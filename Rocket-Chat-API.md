@@ -1,10 +1,11 @@
 * #  LOGIN
 
 **Endpoint**
-POST http://chat.blychain.net/api/v1/login
+> POST http://chat.blychain.net/api/v1/login
 **Content-Type**
-Application/Json
+> Application/Json
 **Body**
+> 
  { 
      "user": "username",
      "password": "password" 
