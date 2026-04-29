@@ -163,3 +163,4 @@ Content-Type: application/json
 - [Create User](https://developer.rocket.chat/apidocs/create-user)
 - [Upload Media Files](https://developer.rocket.chat/apidocs/upload-media-files-to-a-room)
 - [Check Uploaded File](https://developer.rocket.chat/apidocs/check-uploaded-file)
+- [Authentication](https://developer.rocket.chat/apidocs/authentication-api)
