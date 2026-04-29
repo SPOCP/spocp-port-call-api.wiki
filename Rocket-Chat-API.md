@@ -13,8 +13,8 @@ application/json
 ## Body
 ```json
 { 
-"message": { 
+   "message": { 
  	"rid": "roomId_here", 
         "msg": "your message here" 
-           } 
+    } 
 }
