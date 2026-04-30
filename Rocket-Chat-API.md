@@ -4,6 +4,8 @@
 
 ##  Send Message
 
+This API endpoint sends messages to channels and direct conversations.
+
 **Endpoint**
 ```
 POST http://chat.blychain.net/api/v1/chat.sendMessage
@@ -29,6 +31,8 @@ Content-Type: application/json
 ---
 
 ##  Send Files
+
+This feature uses two API endpoints. The first uploads a file, and the second confirms and sends the file to a specific room.
 
 ### API 1 — Upload File
 
@@ -70,6 +74,8 @@ Content-Type: application/json
 
 ##  Create a New Channel
 
+This API endpoint creates a new channel and optionally adds multiple users.
+
 **Endpoint**
 ```
 POST http://chat.blychain.net/api/v1/channels.create
@@ -95,6 +101,8 @@ Content-Type: application/json
 
 ##  Get All Channels
 
+This API endpoint retrieves all channels that the user has joined or created.
+
 **Endpoint**
 ```
 GET http://chat.blychain.net/api/v1/channels.list
@@ -109,6 +117,8 @@ X-User-Id: your_userId
 ---
 
 ##  Add User to Channel
+
+This API endpoint adds a user to an existing channel.
 
 **Endpoint**
 ```
@@ -133,6 +143,8 @@ Content-Type: application/json
 ---
 
 ##  Login using OAuth
+
+This API endpoint authenticates a user using LSP OAuth and returns authentication credentials.
 
 **Endpoint**
 ```
