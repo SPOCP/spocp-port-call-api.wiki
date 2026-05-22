@@ -164,6 +164,48 @@ Content-Type: application/json
   "expiresIn": 300
 }
 ```
+##  Add user into rocket chat 
+This API endpoint adds a user to an rocket chat using admin previliages
+
+**Endpoint**
+```
+POST http://chat.blychain.net/api/v1/users.create
+```
+
+**Headers**
+```
+X-Auth-Token: adminAccount_token
+X-User-Id: adminAccount_userId
+Content-Type: application/json
+```
+
+**Body**
+```json
+{
+  "name": "Jane Doe",
+  "username": "janedoe",
+  "email": "janedoe@gmail.com",
+  "password": "janedoe",
+  "roles": ["user"],
+  "active": true,
+  "verified": true
+}
+```
+##  Get username from rocket chat
+
+This API endpoint get the rocketchat username for the specific user
+
+**Endpoint**
+```
+GET http://chat.blychain.net/api/v1/me
+```
+
+**Headers**
+```
+X-Auth-Token: your_token
+X-User-Id: your_userId
+Content-Type: application/json
+```
 
 ---
 
