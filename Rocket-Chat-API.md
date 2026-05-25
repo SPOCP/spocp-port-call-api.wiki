@@ -206,6 +206,22 @@ X-Auth-Token: your_token
 X-User-Id: your_userId
 Content-Type: application/json
 ```
+##  Check whether user is already present or not in the rocket chat
+
+This API endpoint checks whether the user is already present or not in the rocket chat.
+
+**Endpoint**
+```
+GET http://chat.blychain.net/api/v1/users.info?username=USERNAME
+```
+
+**Headers**
+```
+X-Auth-Token: admin_token
+X-User-Id: admin_userId
+Content-Type: application/json
+```
+
 
 ---
 
@@ -218,3 +234,4 @@ Content-Type: application/json
 - [Upload Media Files](https://developer.rocket.chat/apidocs/upload-media-files-to-a-room)
 - [Check Uploaded File](https://developer.rocket.chat/apidocs/check-uploaded-file)
 - [Authentication](https://developer.rocket.chat/apidocs/authentication-api)
+- [Check user is created](https://developer.rocket.chat/apidocs/get-users-info)
